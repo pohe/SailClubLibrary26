@@ -6,7 +6,7 @@ namespace SailClubLibrary26
 {
     public class Member
     {
-
+        public int No { get; set; }
 
     }
 }
