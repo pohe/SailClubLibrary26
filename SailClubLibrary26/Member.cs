@@ -6,7 +6,7 @@ namespace SailClubLibrary26
 {
     public class Member
     {
-
+        // er i gang med redigering
 
     }
 }
