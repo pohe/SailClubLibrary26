@@ -8,5 +8,7 @@ namespace SailClubLibrary26
     {
         public int No { get; set; }
 
+        // nu er jeg igang med at slette
+
     }
 }
