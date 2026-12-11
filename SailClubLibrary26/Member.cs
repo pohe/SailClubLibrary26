@@ -12,5 +12,7 @@ namespace SailClubLibrary26
 
         //Nu er jeg igang med at lave se oversigt over medlemmer
 
+        //Mere kode er lavet
+
     }
 }
