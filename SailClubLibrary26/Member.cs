@@ -10,5 +10,7 @@ namespace SailClubLibrary26
 
         // nu er jeg igang med at slette
 
+        //Nu er jeg igang med at lave se oversigt over medlemmer
+
     }
 }
